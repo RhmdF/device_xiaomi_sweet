@@ -1,0 +1,29 @@
+android_app_import {
+    name: "AntiDevVerifier",
+    owner: "mipa-ginkgo",
+    apk: "AntiDevVerifier.apk",
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+android_app_import {
+    name: "AntiKeyVerifier",
+    owner: "mipa-ginkgo",
+    apk: "AntiKeyVerifier.apk",
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+android_app_import {
+    name: "AntiSafetycore",
+    owner: "mipa-ginkgo",
+    apk: "AntiSafetycore.apk",
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
