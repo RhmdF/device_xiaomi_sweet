@@ -3,7 +3,7 @@ ro.ext.model=M2101K6G
 ro.ext.processor=Snapdragon 732G                                                         
 ro.ext.battery=5020                                                                     
 ro.ext.camera.front=16                                                                  
-ro.ext.camera.rear=108+5+2
+ro.ext.camera.rear=108,5,2
 
 # Bluetooth
 vendor.bluetooth.soc=cherokee
